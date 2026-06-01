@@ -1,4 +1,4 @@
-# GomokuGame - 爱音五子棋
+# 爱音五子棋
 
 一个基于 Java Swing 的五子棋人机对弈游戏，搭载多级 AI 引擎和 Galgame 风格的角色对话系统。
 
